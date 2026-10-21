@@ -1,6 +1,6 @@
 ---
 agent: plan
-description: Spec-driven development for forge-guide - elicit a behavioral spec for a new rule or change BEFORE anything is written (SpecFirst, arXiv 2607.27167)
+description: Spec-driven development for code-patterns-guide - elicit a behavioral spec for a new rule or change BEFORE anything is written (SpecFirst, arXiv 2607.27167)
 argument-hint: Describe the rule or change you want specified
 ---
 

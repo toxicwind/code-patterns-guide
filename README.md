@@ -1,6 +1,6 @@
 <div align="center">
 
-# forge-guide
+# code-patterns-guide
 
 **A forward-looking style guide for using forge as the master over five code-intelligence capabilities: borrow, search, paper-finder (correlate), race, and audit.**
 

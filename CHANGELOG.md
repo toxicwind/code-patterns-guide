@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to forge-guide are documented here.
+All notable changes to code-patterns-guide are documented here.
 
 ## [Unreleased]
 

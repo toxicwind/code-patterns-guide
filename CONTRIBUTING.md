@@ -1,4 +1,4 @@
-# Contributing to forge-guide
+# Contributing to code-patterns-guide
 
 Rules are flat-numbered. New rules take the next free number in their
 area. Renumbering is forbidden - downstream commits cite rule ids.

@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// forge-guide gate - the machine proof command of the TASK phase.
+// code-patterns-guide gate - the machine proof command of the TASK phase.
 // Zero findings = exit 0. Any finding = exit 1 with a report.
 // Generic by design: checks the guide convention itself. Specialize per guide.
 'use strict';
