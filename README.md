@@ -190,7 +190,7 @@ node bin/validate.js
 (`.github/prompts/task.prompt.md`). A change is not done until the gate exits 0.
 Additionally, every rule added must carry flat R-NNN ids, a Why paragraph naming
 the failure mode, a Correct/Avoid pair, and Provenance (upstream or
-`estate-original`).
+`Pens-original`).
 
 ## SDD workflow
 
